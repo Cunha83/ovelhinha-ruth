@@ -1,11 +1,5 @@
-.venv/
-node_modules/
-.hyperframes/
-__pycache__/
+﻿__pycache__/
 *.pyc
-*/out_smooth30.mp4
-*/audit/gate2_frames/
-*/audio/foley.wav
 *.tmp
-ovelhinha-lili-natal/work/
-ovelhinha-lili-natal/*_16x9.mp4
+**/work/
+*_16x9.mp4
