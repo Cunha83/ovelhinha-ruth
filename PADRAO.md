@@ -22,6 +22,6 @@
 - **Auditoria obrigatória:** conferir quadro a quadro (4 patas, lacinho amarelo e consistência da personagem) antes de entregar; regenerar qualquer cena divergente.
 
 ## CTA e Governança
-- **Política infantil:** CTA dirigido exclusivamente aos **pais** (like, inscrição e compartilhamento). **Nunca** pedir comentários.
+- **Política infantil:** CTA dirigido exclusivamente aos **pais** (like, inscrição e compartilhamento). **Nunca** pedir comentários. Nunca chamar crianças de "meu amor". Usar meu amigo/minha amiga, meu querido/minha querida.
 - Declarar uso de IA na entrega.
 - Não publicar nada sem aprovação.

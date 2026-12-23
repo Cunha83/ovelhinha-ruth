@@ -1,15 +1,25 @@
-﻿# Ovelhinha Ruth
+# Ovelha Ruth — Canal Infantil Cristão
 
-Canal infantil cristão em animação 3D fofa (16:9, 1920x1080, 30fps).
+Projeto dedicado ao canal infantil cristão **Ovelha Ruth** (conteúdo *made-for-kids*, `pt-BR`, 3 a 7 anos).
 
-## Regras do Canal
-Consulte [PADRAO.md](./PADRAO.md) antes de qualquer geração.
-- Referência oficial: \eferences/ruth_3d_sheet.jpg\ (Ruth sempre quadrúpede, exatamente 4 patas, sem humanização, lacinho amarelo).
-- Cenas animadas no Google Flow (sem Ken Burns), entregues mudas para adição posterior da narração oficial.
+## Estrutura do Projeto
 
-## Estrutura
-- \eferences/\: folhas de referência oficiais 3D (Ruth e humanos).
-- \ep01-natal-2d/\: episódio 1 (versão 2D inicial).
-- \ep01-natal-3d/\: episódio 1 (12 cenas 3D animadas no Google Flow, \cena01.mp4\–\cena12.mp4\).
-- \ep02-arca-de-noe/\: episódio 2 — A Arca de Noé (12 cenas 3D mudas 1920x1080/30fps \rca-cena01.mp4\–\rca-cena12.mp4\, auditorias quadro a quadro e thumbnail \rca-thumbnail-1280x720.png\).
-- \docs/superpowers/\: especificações e planos do projeto.
+- **`episodio-01-natal-3d/`** — Produção 3D fofa (iniciada em 20/12/2026)
+  - `references/ruth_3d_sheet.jpg`: Folha oficial 3D quadrúpede da Ovelha Ruth (exatamente 4 patas, lacinho amarelo, bochechas rosadas).
+  - `assets/chars/humanos_3d_sheet.jpg`: Folha fixa dos personagens humanos/anjos 3D (Maria, José, Anjo Gabriel).
+  - `cenas/cena01.mp4` .. `cenas/cena12.mp4`: 12 cenas com animação real pelo Google Flow (`1920x1080`, `30fps`, `15.0s` cada, **mudas**, auditadas quadro a quadro com 4 patas).
+  - `cenas_flow_raw/`: Clipes originais baixados do Google Flow (`8s`, `720p`).
+  - `audit_cena*_flow.jpg`: Folhas de auditoria quadro a quadro (8 frames por cena).
+  - `process_flow_scenes.py`: Script FFmpeg para padronizar os clipes em `1920x1080`, `30fps`, `15s`, mudos.
+- **`episodio-01-natal-2d/`** — Versão inicial 2D storybook (17/12/2026)
+  - `script_scenes.json`, `generate_audio.py`, `build_video.py`, `prepare_fallbacks_and_thumb.py`
+  - `thumbnail_1280x720.png` (`JESUS NASCEU!`), `short1_anjos_pastores_9x16.mp4` (provisório), `short2_manjedoura_9x16.mp4` (liberado)
+  - `V2_PENDING.md`: Registro de pendências da versão 2D.
+- **`docs/`** — Especificação técnica e plano de implementação.
+
+## Regra de Ouro da Personagem
+Ruth é uma ovelhinha bebê **quadrúpede**, sempre sobre **exatamente 4 patas** (2 dianteiras e 2 traseiras), lã branca fofa cacheada, rosto bege claro, olhos castanhos grandes com cílios, bochechas rosadas e lacinho amarelo no topo da cabeça. Nunca bípede, sem braços/mãos, sem texto nas cenas.
+
+## Política Infantil
+- CTA dirigido exclusivamente aos **pais** (like, inscrição e compartilhamento). **Nunca** pedir comentários.
+- Nunca chamar crianças de "meu amor". Usar meu amigo/minha amiga, meu querido/minha querida.
